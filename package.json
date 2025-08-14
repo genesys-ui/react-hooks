@@ -1,0 +1,59 @@
+{
+  "name": "@genesys-ui/react-hooks",
+  "version": "0.1.0",
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.js",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cjs",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rm -rf storybook-static coverage dist",
+    "build": "tsup",
+    "lint": "oxlint -c oxlintrc.json",
+    "start": "npm run storybook",
+    "test": "vitest",
+    "release": "release-it --dry-run",
+    "release:ci": "release-it --ci",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "license": "MIT",
+  "description": "A collection of hooks inspired on ahooks and react-use.",
+  "devDependencies": {
+    "@storybook/addon-a11y": "^9.1.2",
+    "@storybook/addon-docs": "^9.1.2",
+    "@storybook/addon-links": "^9.1.2",
+    "@storybook/addon-themes": "^9.1.2",
+    "@storybook/builder-vite": "^9.1.2",
+    "@storybook/react-vite": "^9.1.2",
+    "@testing-library/react": "^16.3.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "@vitest/coverage-v8": "^3.2.4",
+    "happy-dom": "^18.0.1",
+    "oxlint": "^1.11.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.1.1",
+    "storybook": "^9.1.2",
+    "terser": "^5.43.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "peerDependencies": {
+    "react": ">=19"
+  }
+}
